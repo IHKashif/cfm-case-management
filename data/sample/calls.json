@@ -1,0 +1,38 @@
+{
+ "records": [
+  {
+   "id": "c5de5ca0-23d2-4bdb-bb0a-7d2c6e2a1de7",
+   "parent_type": "Cases",
+   "parent_id": "a1ca5070-026b-4f15-b29a-b3f759f6d8cc",
+   "date_start": "2022-01-02T09:09:31+06:00",
+   "direction": "Outbound",
+   "status": "Not Held",
+   "name": "Call-back 1",
+   "assigned_user_id": "3a12917c-1a26-4889-b870-3800149e259b",
+   "description": "No answer."
+  },
+  {
+   "id": "e7bfb300-6bc5-4064-9c44-9e21f887b735",
+   "parent_type": "Cases",
+   "parent_id": "9342aea6-b4ba-4435-8924-c72e5fc5efee",
+   "date_start": "2022-01-02T09:39:31+06:00",
+   "direction": "Outbound",
+   "status": "Held",
+   "name": "Call-back 1",
+   "assigned_user_id": "bfeaa155-1a28-47b3-a4e4-e25a15fc899e",
+   "description": "Beneficiary informed of the decision."
+  },
+  {
+   "id": "bba694b9-d396-42e6-bfc3-831117cdf774",
+   "parent_type": "Cases",
+   "parent_id": "26bb9d5c-81a2-4b79-a51e-6b634fadad91",
+   "date_start": "2022-01-02T09:51:00+06:00",
+   "direction": "Outbound",
+   "status": "Held",
+   "name": "Call-back 1",
+   "assigned_user_id": "1a358ca0-0d75-485d-99c9-4309570dc195",
+   "description": "Beneficiary informed of the decision."
+  }
+ ],
+ "next_offset": -1
+}

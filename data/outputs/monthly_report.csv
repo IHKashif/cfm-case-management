@@ -1,0 +1,181 @@
+month,wfp_team_c,type,label,logged,closed_by_case_manager,met_deadline,escalated,reopened,loop_closed,median_days_to_close,met_deadline_pct
+2022-01,ENG,L11,"Road, drainage or site problem",174,174,168,6,5,174,2.87,96.6
+2022-01,GFA,L01,E-voucher balance not received,719,719,641,78,33,719,1.83,89.2
+2022-01,GFA,L02,Missing from distribution list,308,308,263,45,18,308,1.83,85.4
+2022-01,GFA,L03,Food quality complaint,244,244,204,40,12,244,2.98,83.6
+2022-01,GFA,L04,Outlet or shop service complaint,324,324,278,46,29,324,4.7,85.8
+2022-01,NUT,L08,Nutrition entitlement not received,216,216,193,23,11,216,1.78,89.4
+2022-01,PA,L12,Information request,354,354,258,96,9,354,3.93,72.9
+2022-01,PA,L13,Staff or partner misconduct,55,55,32,23,1,55,0.94,58.2
+2022-01,PA,L14,Fraud or diversion report,44,44,32,12,3,44,0.88,72.7
+2022-01,PA,L15,Safety or protection concern,26,26,19,7,2,26,0.85,73.1
+2022-01,REG,L05,Assistance card lost or damaged,348,348,307,41,8,348,2.92,88.2
+2022-01,REG,L06,Household data error,287,287,277,10,11,287,2.93,96.5
+2022-01,REG,L07,Fingerprint not recognised,226,226,207,19,9,226,1.86,91.6
+2022-01,SR,L09,Daily payment missing,220,220,211,9,14,220,1.84,95.9
+2022-01,SR,L10,Request to join an activity,179,179,171,8,11,179,4.25,95.5
+2022-02,ENG,L11,"Road, drainage or site problem",189,189,178,11,9,189,2.89,94.2
+2022-02,GFA,L01,E-voucher balance not received,680,680,581,99,39,680,1.84,85.4
+2022-02,GFA,L02,Missing from distribution list,289,289,253,36,10,289,1.82,87.5
+2022-02,GFA,L03,Food quality complaint,250,250,219,31,22,250,2.91,87.6
+2022-02,GFA,L04,Outlet or shop service complaint,267,267,238,29,10,267,4.02,89.1
+2022-02,NUT,L08,Nutrition entitlement not received,201,201,175,26,14,201,1.83,87.1
+2022-02,PA,L12,Information request,340,340,243,97,18,340,3.94,71.5
+2022-02,PA,L13,Staff or partner misconduct,47,47,31,16,1,47,0.91,66.0
+2022-02,PA,L14,Fraud or diversion report,44,44,34,10,2,44,0.95,77.3
+2022-02,PA,L15,Safety or protection concern,26,26,17,9,2,26,0.92,65.4
+2022-02,REG,L05,Assistance card lost or damaged,364,364,310,54,16,364,3.04,85.2
+2022-02,REG,L06,Household data error,345,345,335,10,17,345,2.9,97.1
+2022-02,REG,L07,Fingerprint not recognised,221,221,195,26,9,221,1.87,88.2
+2022-02,SR,L09,Daily payment missing,194,194,188,6,9,194,1.84,96.9
+2022-02,SR,L10,Request to join an activity,180,180,172,8,7,180,4.06,95.6
+2022-03,ENG,L11,"Road, drainage or site problem",186,186,165,21,7,186,3.76,88.7
+2022-03,GFA,L01,E-voucher balance not received,1482,1482,1051,431,63,1482,2.74,70.9
+2022-03,GFA,L02,Missing from distribution list,750,750,555,195,45,750,2.72,74.0
+2022-03,GFA,L03,Food quality complaint,241,241,169,72,11,241,3.8,70.1
+2022-03,GFA,L04,Outlet or shop service complaint,312,312,214,98,12,312,5.84,68.6
+2022-03,NUT,L08,Nutrition entitlement not received,241,241,186,55,8,241,1.99,77.2
+2022-03,PA,L12,Information request,403,403,187,216,19,403,5.71,46.4
+2022-03,PA,L13,Staff or partner misconduct,62,62,31,31,2,62,1.0,50.0
+2022-03,PA,L14,Fraud or diversion report,51,51,39,12,3,51,0.98,76.5
+2022-03,PA,L15,Safety or protection concern,23,23,16,7,0,23,0.93,69.6
+2022-03,REG,L05,Assistance card lost or damaged,383,383,290,93,18,383,3.86,75.7
+2022-03,REG,L06,Household data error,355,355,305,50,19,355,3.94,85.9
+2022-03,REG,L07,Fingerprint not recognised,222,222,172,50,14,222,2.08,77.5
+2022-03,SR,L09,Daily payment missing,221,221,212,9,14,221,2.21,95.9
+2022-03,SR,L10,Request to join an activity,168,168,138,30,7,168,5.81,82.1
+2022-04,ENG,L11,"Road, drainage or site problem",171,171,157,14,7,171,2.97,91.8
+2022-04,GFA,L01,E-voucher balance not received,658,658,537,121,37,658,1.91,81.6
+2022-04,GFA,L02,Missing from distribution list,288,288,236,52,12,288,1.91,81.9
+2022-04,GFA,L03,Food quality complaint,214,214,186,28,10,214,2.96,86.9
+2022-04,GFA,L04,Outlet or shop service complaint,277,277,230,47,15,277,4.78,83.0
+2022-04,NUT,L08,Nutrition entitlement not received,203,203,179,24,3,203,1.87,88.2
+2022-04,PA,L12,Information request,337,337,231,106,14,337,3.99,68.5
+2022-04,PA,L13,Staff or partner misconduct,36,36,20,16,0,36,0.97,55.6
+2022-04,PA,L14,Fraud or diversion report,40,40,29,11,1,40,1.7,72.5
+2022-04,PA,L15,Safety or protection concern,16,16,11,5,0,16,0.88,68.8
+2022-04,REG,L05,Assistance card lost or damaged,317,317,265,52,11,317,2.98,83.6
+2022-04,REG,L06,Household data error,310,310,298,12,16,310,2.95,96.1
+2022-04,REG,L07,Fingerprint not recognised,196,196,167,29,9,196,1.88,85.2
+2022-04,SR,L09,Daily payment missing,198,198,191,7,8,198,1.94,96.5
+2022-04,SR,L10,Request to join an activity,159,159,147,12,10,159,4.82,92.5
+2022-05,ENG,L11,"Road, drainage or site problem",197,197,188,9,7,197,2.92,95.4
+2022-05,GFA,L01,E-voucher balance not received,693,693,601,92,33,693,1.86,86.7
+2022-05,GFA,L02,Missing from distribution list,325,325,274,51,19,325,1.84,84.3
+2022-05,GFA,L03,Food quality complaint,240,240,214,26,14,240,2.95,89.2
+2022-05,GFA,L04,Outlet or shop service complaint,310,310,270,40,13,310,3.98,87.1
+2022-05,NUT,L08,Nutrition entitlement not received,241,241,220,21,15,241,1.82,91.3
+2022-05,PA,L12,Information request,387,387,271,116,14,387,3.96,70.0
+2022-05,PA,L13,Staff or partner misconduct,44,44,34,10,2,44,0.84,77.3
+2022-05,PA,L14,Fraud or diversion report,52,52,42,10,2,52,0.87,80.8
+2022-05,PA,L15,Safety or protection concern,25,25,15,10,1,25,0.95,60.0
+2022-05,REG,L05,Assistance card lost or damaged,411,411,361,50,19,411,2.93,87.8
+2022-05,REG,L06,Household data error,312,312,293,19,15,312,2.98,93.9
+2022-05,REG,L07,Fingerprint not recognised,205,205,176,29,14,205,1.88,85.9
+2022-05,SR,L09,Daily payment missing,225,225,214,11,12,225,1.79,95.1
+2022-05,SR,L10,Request to join an activity,188,188,182,6,9,188,4.7,96.8
+2022-06,ENG,L11,"Road, drainage or site problem",555,555,531,24,25,555,2.94,95.7
+2022-06,GFA,L01,E-voucher balance not received,625,625,558,67,42,625,1.82,89.3
+2022-06,GFA,L02,Missing from distribution list,304,304,257,47,14,304,1.88,84.5
+2022-06,GFA,L03,Food quality complaint,265,265,238,27,17,265,2.92,89.8
+2022-06,GFA,L04,Outlet or shop service complaint,268,268,225,43,13,268,4.09,84.0
+2022-06,NUT,L08,Nutrition entitlement not received,220,220,192,28,12,220,1.85,87.3
+2022-06,PA,L12,Information request,369,369,264,105,16,369,3.95,71.5
+2022-06,PA,L13,Staff or partner misconduct,37,37,22,15,1,37,0.86,59.5
+2022-06,PA,L14,Fraud or diversion report,40,40,33,7,1,40,0.88,82.5
+2022-06,PA,L15,Safety or protection concern,21,21,11,10,0,21,0.92,52.4
+2022-06,REG,L05,Assistance card lost or damaged,352,352,300,52,16,352,2.94,85.2
+2022-06,REG,L06,Household data error,343,343,327,16,17,343,2.95,95.3
+2022-06,REG,L07,Fingerprint not recognised,229,229,201,28,8,229,1.84,87.8
+2022-06,SR,L09,Daily payment missing,215,215,209,6,10,215,1.83,97.2
+2022-06,SR,L10,Request to join an activity,163,163,155,8,4,163,4.68,95.1
+2022-07,ENG,L11,"Road, drainage or site problem",589,589,568,21,29,589,2.92,96.4
+2022-07,GFA,L01,E-voucher balance not received,719,719,614,105,35,719,1.85,85.4
+2022-07,GFA,L02,Missing from distribution list,339,339,298,41,16,339,1.83,87.9
+2022-07,GFA,L03,Food quality complaint,252,252,215,37,11,252,2.88,85.3
+2022-07,GFA,L04,Outlet or shop service complaint,296,296,263,33,17,296,3.97,88.9
+2022-07,NUT,L08,Nutrition entitlement not received,217,217,190,27,12,217,1.75,87.6
+2022-07,PA,L12,Information request,389,389,276,113,8,389,3.92,71.0
+2022-07,PA,L13,Staff or partner misconduct,46,46,35,11,4,46,0.84,76.1
+2022-07,PA,L14,Fraud or diversion report,38,38,28,10,2,38,0.94,73.7
+2022-07,PA,L15,Safety or protection concern,19,19,12,7,2,19,0.87,63.2
+2022-07,REG,L05,Assistance card lost or damaged,403,403,349,54,17,403,2.93,86.6
+2022-07,REG,L06,Household data error,327,327,312,15,15,327,2.95,95.4
+2022-07,REG,L07,Fingerprint not recognised,232,232,201,31,10,232,1.91,86.6
+2022-07,SR,L09,Daily payment missing,201,201,196,5,8,201,1.8,97.5
+2022-07,SR,L10,Request to join an activity,174,174,164,10,8,174,4.88,94.3
+2022-08,ENG,L11,"Road, drainage or site problem",580,580,554,26,25,580,2.88,95.5
+2022-08,GFA,L01,E-voucher balance not received,694,694,607,87,41,694,1.83,87.5
+2022-08,GFA,L02,Missing from distribution list,342,342,296,46,24,342,1.89,86.5
+2022-08,GFA,L03,Food quality complaint,273,273,247,26,10,273,2.9,90.5
+2022-08,GFA,L04,Outlet or shop service complaint,309,309,267,42,20,309,4.3,86.4
+2022-08,NUT,L08,Nutrition entitlement not received,240,240,212,28,15,240,1.84,88.3
+2022-08,PA,L12,Information request,371,371,260,111,18,371,3.99,70.1
+2022-08,PA,L13,Staff or partner misconduct,46,46,26,20,1,46,0.96,56.5
+2022-08,PA,L14,Fraud or diversion report,39,39,32,7,1,39,0.9,82.1
+2022-08,PA,L15,Safety or protection concern,20,20,13,7,1,20,0.91,65.0
+2022-08,REG,L05,Assistance card lost or damaged,390,390,338,52,25,390,2.92,86.7
+2022-08,REG,L06,Household data error,348,348,337,11,13,348,2.99,96.8
+2022-08,REG,L07,Fingerprint not recognised,254,254,228,26,15,254,1.77,89.8
+2022-08,SR,L09,Daily payment missing,230,230,226,4,15,230,1.9,98.3
+2022-08,SR,L10,Request to join an activity,175,175,168,7,8,175,4.78,96.0
+2022-09,ENG,L11,"Road, drainage or site problem",559,559,534,25,26,559,2.91,95.5
+2022-09,GFA,L01,E-voucher balance not received,661,661,575,86,41,661,1.85,87.0
+2022-09,GFA,L02,Missing from distribution list,315,315,267,48,17,315,1.88,84.8
+2022-09,GFA,L03,Food quality complaint,231,231,202,29,6,231,2.96,87.4
+2022-09,GFA,L04,Outlet or shop service complaint,264,264,237,27,16,264,4.06,89.8
+2022-09,NUT,L08,Nutrition entitlement not received,231,231,202,29,10,231,1.85,87.4
+2022-09,PA,L12,Information request,338,338,244,94,15,338,3.89,72.2
+2022-09,PA,L13,Staff or partner misconduct,41,41,20,21,1,41,1.0,48.8
+2022-09,PA,L14,Fraud or diversion report,43,43,33,10,1,43,0.96,76.7
+2022-09,PA,L15,Safety or protection concern,22,22,10,12,1,22,1.75,45.5
+2022-09,REG,L05,Assistance card lost or damaged,389,389,332,57,22,389,2.95,85.3
+2022-09,REG,L06,Household data error,352,352,330,22,22,352,2.99,93.8
+2022-09,REG,L07,Fingerprint not recognised,199,199,175,24,8,199,1.86,87.9
+2022-09,SR,L09,Daily payment missing,204,204,198,6,16,204,1.83,97.1
+2022-09,SR,L10,Request to join an activity,155,155,149,6,9,155,4.24,96.1
+2022-10,ENG,L11,"Road, drainage or site problem",172,172,163,9,9,172,2.92,94.8
+2022-10,GFA,L01,E-voucher balance not received,647,647,558,89,35,647,1.82,86.2
+2022-10,GFA,L02,Missing from distribution list,317,317,278,39,15,317,1.83,87.7
+2022-10,GFA,L03,Food quality complaint,239,239,206,33,12,239,2.86,86.2
+2022-10,GFA,L04,Outlet or shop service complaint,291,291,245,46,16,291,4.77,84.2
+2022-10,NUT,L08,Nutrition entitlement not received,212,212,192,20,10,212,1.81,90.6
+2022-10,PA,L12,Information request,349,349,231,118,13,349,3.98,66.2
+2022-10,PA,L13,Staff or partner misconduct,43,43,22,21,1,43,1.0,51.2
+2022-10,PA,L14,Fraud or diversion report,39,39,31,8,4,39,0.92,79.5
+2022-10,PA,L15,Safety or protection concern,19,19,12,7,0,19,0.94,63.2
+2022-10,REG,L05,Assistance card lost or damaged,369,369,315,54,20,369,2.91,85.4
+2022-10,REG,L06,Household data error,327,327,315,12,13,327,2.89,96.3
+2022-10,REG,L07,Fingerprint not recognised,220,220,201,19,10,220,1.74,91.4
+2022-10,SR,L09,Daily payment missing,209,209,204,5,14,209,1.87,97.6
+2022-10,SR,L10,Request to join an activity,201,201,196,5,10,201,4.76,97.5
+2022-11,ENG,L11,"Road, drainage or site problem",176,176,164,12,7,176,2.96,93.2
+2022-11,GFA,L01,E-voucher balance not received,609,609,526,83,25,609,1.8,86.4
+2022-11,GFA,L02,Missing from distribution list,309,309,274,35,9,309,1.86,88.7
+2022-11,GFA,L03,Food quality complaint,255,255,227,28,12,255,2.9,89.0
+2022-11,GFA,L04,Outlet or shop service complaint,275,275,231,44,17,275,4.23,84.0
+2022-11,NUT,L08,Nutrition entitlement not received,224,224,195,29,15,224,1.85,87.1
+2022-11,PA,L12,Information request,391,391,279,112,13,391,3.94,71.4
+2022-11,PA,L13,Staff or partner misconduct,51,51,30,21,4,51,0.95,58.8
+2022-11,PA,L14,Fraud or diversion report,33,33,26,7,1,33,0.92,78.8
+2022-11,PA,L15,Safety or protection concern,21,21,14,7,0,21,0.92,66.7
+2022-11,REG,L05,Assistance card lost or damaged,773,773,680,93,38,773,2.91,88.0
+2022-11,REG,L06,Household data error,327,327,311,16,15,327,2.96,95.1
+2022-11,REG,L07,Fingerprint not recognised,201,201,169,32,8,201,1.9,84.1
+2022-11,SR,L09,Daily payment missing,219,219,210,9,8,219,1.84,95.9
+2022-11,SR,L10,Request to join an activity,177,177,169,8,11,177,4.71,95.5
+2022-12,ENG,L11,"Road, drainage or site problem",192,176,171,7,7,161,2.83,89.1
+2022-12,GFA,L01,E-voucher balance not received,675,625,529,102,30,584,1.85,78.4
+2022-12,GFA,L02,Missing from distribution list,339,314,280,38,18,290,1.87,82.6
+2022-12,GFA,L03,Food quality complaint,247,218,201,23,5,199,2.91,81.4
+2022-12,GFA,L04,Outlet or shop service complaint,258,217,195,26,10,196,3.98,75.6
+2022-12,NUT,L08,Nutrition entitlement not received,221,210,193,18,6,199,1.78,87.3
+2022-12,PA,L12,Information request,385,343,252,98,17,318,3.95,65.5
+2022-12,PA,L13,Staff or partner misconduct,42,41,25,16,1,39,0.93,59.5
+2022-12,PA,L14,Fraud or diversion report,46,43,36,8,1,40,0.91,78.3
+2022-12,PA,L15,Safety or protection concern,17,15,8,8,0,14,0.96,47.1
+2022-12,REG,L05,Assistance card lost or damaged,386,341,311,35,15,315,2.93,80.6
+2022-12,REG,L06,Household data error,320,293,286,7,10,269,2.92,89.4
+2022-12,REG,L07,Fingerprint not recognised,237,216,193,23,10,201,1.87,81.4
+2022-12,SR,L09,Daily payment missing,225,208,202,9,5,197,1.85,89.8
+2022-12,SR,L10,Request to join an activity,173,148,139,9,5,131,4.78,80.3

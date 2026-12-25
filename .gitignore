@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# large files rebuilt by `python -m cfm.pipeline --generate` (samples are in data/sample/)
+data/raw/
+data/processed/
+data/outputs/cases_checked.csv

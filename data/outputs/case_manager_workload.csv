@@ -1,0 +1,25 @@
+assigned_user_id,cases,met_deadline,median_hours_to_pick_up,open_now,in_review,full_name,user_name,team_id,area,org_id
+b394fb36-bb2d-420f-8f88-080b10a3d6b2,841,91.4,21.2,6,80,Sohel Barua,cm.eng.balukhali@wfp.example,ENG,Balukhali,WFP
+f1d69ed6-17f5-4837-9708-20fe119a72d1,1020,93.0,20.9,4,115,Rumana Kabir,cm.eng.kutupalong@wfp.example,ENG,Kutupalong,WFP
+9c653938-2b05-47e6-9aff-b2297631a992,1355,97.0,18.7,3,134,Nadia Kabir,cm.eng.teknaf@wfp.example,ENG,Teknaf,WFP
+b774eb52-48db-40af-b215-8370d269a9a5,523,96.9,19.0,3,57,Tania Das,cm.eng.ukhiasouth@wfp.example,ENG,Ukhia south,WFP
+3d9c1724-11e2-4b8f-ab0d-549b6f03675a,4647,84.0,17.8,41,495,Mahfuz Sultana,cm.gfa.balukhali@sundarpur.example,GFA,Balukhali,CP02
+e8e25d94-0ed9-4475-9531-985d5d9dc9f8,5392,90.4,16.5,30,596,Sharmin Karim,cm.gfa.kutupalong@brightwater.example,GFA,Kutupalong,CP01
+0cb1e29c-658c-4a14-95e6-0af593bd04cf,6672,82.6,18.0,49,696,Shirin Chowdhury,cm.gfa.teknaf@bayshore.example,GFA,Teknaf,CP03
+f28c105d-1fb1-4c23-90c1-92cfd3ac94af,2775,73.5,18.8,25,249,Shirin Barua,cm.gfa.ukhiasouth@wfp.example,GFA,Ukhia south,WFP
+5f557203-3018-40c5-a38f-d547923a7369,623,80.7,7.9,2,66,Nadia Sultana,cm.nut.balukhali@sundarpur.example,NUT,Balukhali,CP02
+d0eda82f-8f6d-4558-8ef8-aa3892276658,732,93.0,2.9,1,65,Asif Sarker,cm.nut.kutupalong@brightwater.example,NUT,Kutupalong,CP01
+ec66a787-95e7-41d1-b731-af10506bf2ef,948,87.8,4.4,6,97,Lima Das,cm.nut.teknaf@bayshore.example,NUT,Teknaf,CP03
+34b9b5df-9e77-49b1-8f42-05b4907a70c3,370,85.9,4.2,2,31,Fahim Sultana,cm.nut.ukhiasouth@wfp.example,NUT,Ukhia south,WFP
+83f73f16-dbf4-48b2-b0c4-312d20203626,1361,61.9,21.5,11,206,Nayeem Chowdhury,cm.pa.balukhali@wfp.example,PA,Balukhali,WFP
+5e8766ed-88da-4401-ab40-13ef254b0c4e,1597,66.8,20.7,15,212,Nayeem Barua,cm.pa.kutupalong@wfp.example,PA,Kutupalong,WFP
+7b45145c-1a81-482c-a4e5-0cad66237a04,1950,75.5,20.4,13,235,Priya Biswas,cm.pa.teknaf@wfp.example,PA,Teknaf,WFP
+dfe01893-f3ae-40b6-87ac-1491def88334,818,60.6,21.6,9,109,Asif Sultana,cm.pa.ukhiasouth@wfp.example,PA,Ukhia south,WFP
+230d977e-e225-4159-8720-771f8ca81811,2740,84.4,20.2,16,256,Tumpa Biswas,cm.reg.balukhali@wfp.example,REG,Balukhali,WFP
+7f1b103c-df15-42b0-aab4-77d26415479c,3234,89.1,19.0,25,332,Mahfuz Sarker,cm.reg.kutupalong@wfp.example,REG,Kutupalong,WFP
+26bb7dbd-2d1c-4af0-953e-7c2a26a2c0bd,3903,94.6,17.6,27,378,Shirin Karim,cm.reg.teknaf@wfp.example,REG,Teknaf,WFP
+fc891b4a-6a50-4f4d-b4d6-6a3a47469a4d,1601,80.0,20.5,25,163,Rakib Biswas,cm.reg.ukhiasouth@wfp.example,REG,Ukhia south,WFP
+12bd4ace-faec-4d38-9be4-bcfc49b64a08,1132,94.7,18.9,13,135,Nadia Sultana,cm.sr.balukhali@sundarpur.example,SR,Balukhali,CP02
+7ebff206-8673-4721-8cdd-2055930d6eaf,1322,93.4,19.6,14,141,Ruma Das,cm.sr.kutupalong@brightwater.example,SR,Kutupalong,CP01
+8ede0d7a-c3ba-4a9e-93de-ef86ab1031d0,1555,95.4,18.4,10,153,Joya Das,cm.sr.teknaf@bayshore.example,SR,Teknaf,CP03
+eeeacbe2-26e8-4555-9790-f82ec1d3fcff,645,96.3,17.3,5,75,Fahim Biswas,cm.sr.ukhiasouth@wfp.example,SR,Ukhia south,WFP

@@ -1,0 +1,56 @@
+{
+ "records": [
+  {
+   "qr_code": "CFM-L01-HD01",
+   "label_id": "L01",
+   "label": "E-voucher balance not received",
+   "camp": "Camp 1",
+   "helpdesk": "Camp 1 East feedback desk",
+   "helpdesk_id": "HD01",
+   "severity": "High",
+   "sensitive": false,
+   "case_manager": "Sharmin Karim",
+   "case_manager_email": "cm.gfa.kutupalong@brightwater.example",
+   "escalation_days": 3,
+   "escalation_to": "Rubel Hasan",
+   "escalation_email": "gfa.lead@wfp.example",
+   "wfp_team": "General Food Assistance",
+   "team_id": "GFA"
+  },
+  {
+   "qr_code": "CFM-L02-HD01",
+   "label_id": "L02",
+   "label": "Missing from distribution list",
+   "camp": "Camp 1",
+   "helpdesk": "Camp 1 East feedback desk",
+   "helpdesk_id": "HD01",
+   "severity": "High",
+   "sensitive": false,
+   "case_manager": "Sharmin Karim",
+   "case_manager_email": "cm.gfa.kutupalong@brightwater.example",
+   "escalation_days": 3,
+   "escalation_to": "Rubel Hasan",
+   "escalation_email": "gfa.lead@wfp.example",
+   "wfp_team": "General Food Assistance",
+   "team_id": "GFA"
+  },
+  {
+   "qr_code": "CFM-L03-HD01",
+   "label_id": "L03",
+   "label": "Food quality complaint",
+   "camp": "Camp 1",
+   "helpdesk": "Camp 1 East feedback desk",
+   "helpdesk_id": "HD01",
+   "severity": "Medium",
+   "sensitive": false,
+   "case_manager": "Sharmin Karim",
+   "case_manager_email": "cm.gfa.kutupalong@brightwater.example",
+   "escalation_days": 5,
+   "escalation_to": "Rubel Hasan",
+   "escalation_email": "gfa.lead@wfp.example",
+   "wfp_team": "General Food Assistance",
+   "team_id": "GFA"
+  }
+ ],
+ "next_offset": -1
+}
